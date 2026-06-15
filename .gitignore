@@ -1,0 +1,10 @@
+credentials.json
+secret.key
+token.pickle
+venv/
+__pycache__/
+.vscode/
+logs/
+encrypted/
+uploads/
+*.enc
