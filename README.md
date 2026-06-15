@@ -29,6 +29,7 @@ AutoVault solves ALL of these:
 - ✅ Automatic backup with one click
 - ✅ Multi-cloud redundancy
 - ✅ Complete CSV audit trail
+
 User Files
 
 ↓
